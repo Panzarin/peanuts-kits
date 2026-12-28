@@ -41,4 +41,4 @@ shader_note	Mario Party Superstars shaders
 depth_mode	zero
 
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
-online_play	openpak@1.1.1
+online_play	openpak@latest

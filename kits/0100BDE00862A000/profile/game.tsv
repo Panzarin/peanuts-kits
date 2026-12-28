@@ -38,4 +38,4 @@ shader_groups	/model/=model /texture/=texture /snd/=snd /layout/=layout /effect/
 shader_note	Mario Tennis Aces shaders
 
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
-online_play	openpak@3.1.0
+online_play	openpak@latest

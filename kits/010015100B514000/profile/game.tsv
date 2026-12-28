@@ -97,4 +97,4 @@ aspect_plan	ff773e90972d544eb79406eaa65396d5	width_movz	m0x69b190	08f080d2
 # PEANUTS end
 
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
-online_play	openpak@1.2.1,1.2.0
+online_play	openpak@latest

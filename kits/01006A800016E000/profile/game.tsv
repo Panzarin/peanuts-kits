@@ -42,4 +42,4 @@ shader_groups	/data.arc/SHDR=shdr /data.arc/EFFN=effect /data.arc/SARC=ui
 shader_note	Super Smash Bros. Ultimate shaders
 
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
-online_play	rustendo:ssbu@13.0.5 openpak@13.0.5
+online_play	rustendo:ssbu@13.0.5 openpak@latest

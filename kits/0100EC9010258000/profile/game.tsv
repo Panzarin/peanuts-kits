@@ -40,4 +40,4 @@ shader_note	Streets of Rage 4 shaders
 mem_used	0x76d8000
 
 # Online play providers (dev.peanuts.online): offered, not tested yet on a device
-online_play	openpak@1.0.9
+online_play	openpak@latest
