@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/catalog.py from catalog/games.tsv and the kits. Edit a kit or catalog/games.tsv, not this page. -->
 
-This table covers 538 game kits (529 released, 9 waiting in `dev`). It is generated directly from each kit folder so requirements, features, and tested GPU families stay in sync with the files.
+This table covers 535 game kits (529 released, 6 waiting in `dev`). It is generated directly from each kit folder so requirements, features, and tested GPU families stay in sync with the files.
 
 ## What app gates mean vs. playtesting
 
@@ -405,7 +405,6 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Return of the Obra Dinn | `010032E00E6E2000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Rhythm Heaven Groove | `0100D9F01D474000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip), Adreno 830 (qualcomm) |
 | ROMANCE OF THE THREE KINGDOMS 8 REMAKE | `0100C2A01A730000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia) | `010019D01D736000` | Coming | 0.2.3 | - | - | Supported | - | options, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | Romance of the Three Kingdoms XIV with Power Up Kit (KR) | `01006C5012DCE000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 840 (turnip) |
 | ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack | `0100ED7012DB2000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack Bundle (Asian version) | `0100CD4012DCA000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
@@ -417,7 +416,6 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Salt and Sanctuary | `0100D250083B4000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.0.3: Verified | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Sam & Max: The Devil's Playhouse | `0100D5501857E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Scott Pilgrim vs. The World: The Game | `0100394011C30000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 650 (turnip) |
-| SD GUNDAM BATTLE ALLIANCE | `01002BE016054000` | Coming | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | SD GUNDAM BATTLE ALLIANCE | `010080001783A000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip) |
 | Sea of Stars | `01008C0016544000` | Released | 0.2.3 | - | - | 1.0.45861: Untested, 2.0.59001: Untested, 3.0.60151: Supported | - | recommend, fps, shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
 | SEGA AGES Virtua Racing | `010054400D2E6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
@@ -454,7 +452,6 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Stacklands | `01008B701BEE8000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | STAR OCEAN First Departure R | `0100EBF00E702000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | STAR OCEAN THE SECOND STORY R | `010065301A2E0000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders, prewarm | Adreno 740 (turnip) |
-| STAR WARS: The Force Unleashed | `0100153014544000` | Coming | 0.2.3 | - | - | Verified | - | shaders | Adreno 740 (turnip) |
 | Stardew Valley | `0100E65002BB8000` | Released | 0.2.3 | - | - | Supported | - | online-play, shaders | Adreno 740 (turnip) |
 | SteamWorld Dig | `01009320084A4000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | SteamWorld Dig 2 | `0100CA9002322000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
