@@ -30,7 +30,6 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010015100B514000	Super Mario Bros. Wonder	yes	0.2.3		custom		1.0.0: Untested, 1.0.1: Untested, 1.2.0: Untested, 1.2.1: Supported		fps,aspect,online-play,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 650 (turnip)
 010015101DEF8000	PICROSS S NAMCO LEGENDARY edition	yes	0.2.3		custom	2	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100152000022000	Mario Kart 8 Deluxe	yes	0.2.3		custom		4.0.0: Untested, 4.0.1: Supported	patches	aspect,local-play,online-play,shaders	Adreno 740 (turnip)
-0100153014544000	STAR WARS: The Force Unleashed	no	0.2.3		custom		Verified		shaders	Adreno 740 (turnip)
 010015401F89E000	Planet of Lana II	yes	0.2.3		custom	1	Untested		fps,shaders	
 010015F01C8EC000	Five Nights at Freddy's: Into the Pit	yes	0.2.3		custom		Untested		shaders	
 010016100A186000	SteamWorld Heist: Ultimate Edition	yes	0.2.3		custom		Untested		shaders	
@@ -44,7 +43,6 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100199023B2E000	Atelier Ryza: Ever Darkness & the Secret Hideout DX	yes	0.2.3		custom		1.2.0: Untested, 1.0.0: Experimental		shaders	Adreno 740 (turnip)
 010019A01E2F2000	Metroid Prime 4: Beyond	yes	0.2.3		custom		Experimental	patches	recommend,shaders	
 010019C00E9CC000	The Witcher 3: Wild Hunt - Complete Edition	yes	0.2.3		custom		Supported		recommend,fps,shaders	Adreno 740 (turnip)
-010019D01D736000	ROMANCE OF THE THREE KINGDOMS 8 REMAKE (Asia)	no	0.2.3		custom		Supported		options,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 01001A30155B6000	Piczle Puzzle & Watch Collection	yes	0.2.3		ue4		Untested		shaders	
 01001B300B9BE000	Diablo III: Eternal Collection	yes	0.2.3		custom		Supported		aspect,online-play,shaders	Adreno 740 (turnip)
 01001B90277BE000	Woodo	yes	0.2.3		unity	3	Verified		shaders	Adreno 740 (turnip)
@@ -84,7 +82,6 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01002B00111A2000	Hyrule Warriors: Age of Calamity	yes	0.2.3		custom		Supported	patches	fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002B30028F6000	Celeste	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
 01002B901FA74000	PICROSS S Doraemon & F Characters edition	yes	0.2.3		custom		Untested		shaders	
-01002BE016054000	SD GUNDAM BATTLE ALLIANCE	no	0.2.3		ue4	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002C0008E52000	Tales of Vesperia: Definitive Edition	yes	0.2.3		custom	3	Supported		shaders	Adreno 830 (turnip)
 01002C000B552000	Taiko no Tatsujin: Drum 'n' Fun!	yes	0.2.3		custom		Supported		shaders	Adreno 735 (turnip)
 01002C9022770000	Trails in the Sky 1st Chapter	yes	0.2.3		custom		Supported	d16-pass-end	shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 735 (qualcomm)
