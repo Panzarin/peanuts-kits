@@ -226,7 +226,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100698009C6E000	Blasphemous	yes	0.2.3		custom		Untested		shaders	
 010069C01AB82000	SHIN MEGAMI TENSEI V: Vengeance	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (turnip), Adreno 750 (turnip)
 01006A800016E000	Super Smash Bros. Ultimate	yes	0.2.3		custom		Experimental		online-play,shaders	Adreno 740 (turnip)
-01006AE02236C000	Double Dragon Revive	yes	0.2.3		ue4		Untested		shaders	
+01006AE02236C000	Double Dragon Revive	yes	0.2.3		ue4		1.0.0: Supported, N1.10: Untested		shaders	Adreno 740 (turnip)
 01006B1011B9E000	80's OVERDRIVE	yes	0.2.3		custom		Supported		shaders	Adreno 830 (qualcomm), Adreno 830 (turnip)
 01006B601380E000	Kirby's Return to Dream Land Deluxe	yes	0.2.3		custom		Supported	firmware-fonts	aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01006B7014156000	FINAL FANTASY II (Pixel Remaster)	yes	0.2.3		unity		Verified		shaders	Adreno 740 (turnip)
