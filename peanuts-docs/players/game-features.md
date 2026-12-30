@@ -519,7 +519,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Legend of Heroes: Trails into Reverie | `01008CB0156BC000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | The Legend of Heroes: Trails through Daybreak II | `0100F6701FED4000` | Released | 0.2.3 | - | - | Supported | d16-pass-end | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | The Legend of Heroes: Trails to Azure | `0100FBE015910000` | Released | 0.3.0 | kit.guest_vulkan | - | Supported | guest-vulkan | shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
-| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | Released | 0.2.3 | - | - | 1.9.0: Verified, 1.6.0: Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip), Adreno 830 (turnip), Adreno 710 (turnip), Adreno 810 (turnip) |
+| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | Released | 0.2.3 | - | - | 1.9.0: Verified, 1.6.0: Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip), Adreno 830 (turnip), Adreno 710 (turnip), Adreno 810 (turnip), Adreno 720 (turnip) |
 | The Legend of Zelda: Echoes of Wisdom | `01008CF01BAAC000` | Released | 0.2.3 | - | - | Supported | patches, firmware-fonts | fps, aspect, shaders | - |
 | The Legend of Zelda: Link's Awakening | `01006BB00C6F0000` | Released | 0.2.3 | - | - | Supported | patches, extra-py | fps, aspect, shaders, prewarm | Adreno 740, Adreno 740 (turnip) |
 | The Legend of Zelda: Skyward Sword HD | `01002DA013484000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders, prewarm | Adreno 740 (turnip) |

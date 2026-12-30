@@ -282,7 +282,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01007CD01FAE0000	BAKERU	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip)
 01007E3006DDA000	Kirby Star Allies	yes	0.2.3		custom		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01007E301AA90000	Professor Layton and the New World of Steam	yes	0.2.3		ue5		Supported		fps,shaders	Adreno 740 (turnip)
-01007EF00011E000	The Legend of Zelda: Breath of the Wild	yes	0.2.3		custom		1.9.0: Verified, 1.6.0: Supported	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip), Adreno 830 (turnip), Adreno 710 (turnip), Adreno 810 (turnip)
+01007EF00011E000	The Legend of Zelda: Breath of the Wild	yes	0.2.3		custom		1.9.0: Verified, 1.6.0: Supported	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 840 (turnip), Adreno 830 (turnip), Adreno 710 (turnip), Adreno 810 (turnip), Adreno 720 (turnip)
 010080001783A000	SD GUNDAM BATTLE ALLIANCE	yes	0.2.3		ue4		Supported		shaders	Adreno 750 (turnip)
 0100801011C3E000	Persona 5 Strikers	yes	0.2.3		custom		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100812014172000	Danganronpa: Trigger Happy Havoc Anniversary Edition	no	0.2.3		unity	3	Verified		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Xclipse 940 (radv)
